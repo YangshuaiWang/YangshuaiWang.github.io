@@ -186,6 +186,33 @@
   ],
   "publications": [
     {
+      "num": 29,
+      "author_note": "Corresponding author",
+      "authors": [
+        "Jiale Linghu",
+        "me"
+      ],
+      "title": "Relaxation-Spectrum Random Feature Methods for Periodic Unsteady Flows",
+      "year": 2026,
+      "status": "accepted",
+      "links": [
+        {
+          "type": "preprint",
+          "url": "https://arxiv.org/abs/2606.15571",
+          "provider": "arxiv",
+          "name": "Earlier preprint"
+        }
+      ],
+      "slug": "2026-liquid-random-feature-methods-for-time-dependent",
+      "source_url": "https://sites.google.com/view/yangshuaiwang/selected-publications",
+      "source_checked": "2026-11-30",
+      "source_order": 29,
+      "source_text": "[29] (Corresponding author) Jiale Linghu and Yangshuai Wang, Relaxation-Spectrum Random Feature Methods for Periodic Unsteady Flows, accepted by Phys. Fluids, 2026.",
+      "source_links": [],
+      "previous_title": "Liquid Random Feature Methods for Time-Dependent Partial Differential Equations",
+      "venue": "Phys. Fluids (accepted)"
+    },
+    {
       "num": 28,
       "author_note": null,
       "authors": [
@@ -1317,32 +1344,6 @@
       "source_text": "[16] (Corresponding author) Xi'an Li, Jiale Linghu and Yangshuai Wang, Random Feature Kalman Filtering for Linear PDE Data Assimilation, 2026, arXiv preprint, under review.",
       "source_links": [
         "https://arxiv.org/abs/2606.16086"
-      ]
-    },
-    {
-      "num": 15,
-      "author_note": "Corresponding author",
-      "authors": [
-        "Jiale Linghu",
-        "me"
-      ],
-      "title": "Liquid Random Feature Methods for Time-Dependent Partial Differential Equations",
-      "year": 2026,
-      "status": "under review",
-      "links": [
-        {
-          "type": "preprint",
-          "url": "https://arxiv.org/abs/2606.15571",
-          "provider": "arxiv"
-        }
-      ],
-      "slug": "2026-liquid-random-feature-methods-for-time-dependent",
-      "source_url": "https://sites.google.com/view/yangshuaiwang/selected-preprints",
-      "source_checked": "2026-10-24",
-      "source_order": 15,
-      "source_text": "[15] (Corresponding author) Jiale Linghu and Yangshuai Wang, Liquid Random Feature Methods for Time-Dependent Partial Differential Equations, 2026, arXiv preprint, under review.",
-      "source_links": [
-        "https://arxiv.org/abs/2606.15571"
       ]
     },
     {
