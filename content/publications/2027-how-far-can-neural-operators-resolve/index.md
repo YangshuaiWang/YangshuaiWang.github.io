@@ -8,7 +8,7 @@ date_precision: year
 publication_types:
 - paper-conference
 publication:
-  name: AAAI 2027 (accepted)
+  name: Proceedings of the AAAI Conference on Artificial Intelligence (accepted)
 peer_reviewed: true
 tags:
 - publication
