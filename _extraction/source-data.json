@@ -186,6 +186,26 @@
   ],
   "publications": [
     {
+      "num": 31,
+      "author_note": null,
+      "authors": [
+        "Jiale Linghu",
+        "Jiayuan Peng",
+        "me"
+      ],
+      "title": "Topology-explicit compression enables continued atomistic simulation of dislocations",
+      "venue": "Phys. Rev. Res. (accepted)",
+      "slug": "2026-topology-explicit-compression-enables-continued-atomistic-simulation-of-dislocations",
+      "links": [],
+      "year": 2026,
+      "status": "accepted",
+      "source_url": "https://sites.google.com/view/yangshuaiwang/selected-publications",
+      "source_checked": "2026-12-12",
+      "source_order": 31,
+      "source_text": "[31] Jiale Linghu, Jiayuan Peng and Yangshuai Wang, Topology-explicit compression enables continued atomistic simulation of dislocations, Phys. Rev. Res. (accepted), 2026.",
+      "source_links": []
+    },
+    {
       "num": 30,
       "author_note": null,
       "authors": [
