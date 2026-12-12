@@ -187,7 +187,7 @@
   "publications": [
     {
       "num": 31,
-      "author_note": null,
+      "author_note": "Corresponding author",
       "authors": [
         "Jiale Linghu",
         "Jiayuan Peng",
@@ -202,12 +202,12 @@
       "source_url": "https://sites.google.com/view/yangshuaiwang/selected-publications",
       "source_checked": "2026-12-12",
       "source_order": 31,
-      "source_text": "[31] Jiale Linghu, Jiayuan Peng and Yangshuai Wang, Topology-explicit compression enables continued atomistic simulation of dislocations, Phys. Rev. Res. (accepted), 2026.",
+      "source_text": "[31] (Corresponding author) Jiale Linghu, Jiayuan Peng and Yangshuai Wang, Topology-explicit compression enables continued atomistic simulation of dislocations, Phys. Rev. Res. (accepted), 2026.",
       "source_links": []
     },
     {
       "num": 30,
-      "author_note": null,
+      "author_note": "Corresponding author",
       "authors": [
         "Jiale Linghu",
         "me"
@@ -221,7 +221,7 @@
       "source_url": "https://sites.google.com/view/yangshuaiwang/selected-publications",
       "source_checked": "2026-12-01",
       "source_order": 30,
-      "source_text": "[30] Jiale Linghu and Yangshuai Wang, How Far Can Neural Operators Resolve? Calibrated Spectral Confidence Bands for Capacity Selection, Proceedings of the AAAI Conference on Artificial Intelligence (accepted), 2027.",
+      "source_text": "[30] (Corresponding author) Jiale Linghu and Yangshuai Wang, How Far Can Neural Operators Resolve? Calibrated Spectral Confidence Bands for Capacity Selection, Proceedings of the AAAI Conference on Artificial Intelligence (accepted), 2027.",
       "source_links": []
     },
     {
