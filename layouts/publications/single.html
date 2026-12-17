@@ -1,7 +1,7 @@
 {{ define "main" }}
 <main class="academic-paper max-w-5xl mx-auto px-6" id="main-content">
   <nav aria-label="Breadcrumb" class="academic-breadcrumb">
-    <a href="{{ "/" | relURL }}">Home</a> / {{ if in .Params.tags "publication" }}<a href="{{ "/publications/" | relURL }}">Publications</a>{{ else }}<a href="{{ "/preprints/" | relURL }}">Preprints & other writing</a>{{ end }}
+    <a href="{{ "/" | relURL }}">Home</a>{{ if in .Params.tags "publication" }} / <a href="{{ "/publications/" | relURL }}">Publications</a>{{ end }}
   </nav>
   <article>
     <h1 class="text-3xl sm:text-4xl font-bold tracking-tight" data-pagefind-meta="title" data-pagefind-body>{{ .Title }}</h1>
