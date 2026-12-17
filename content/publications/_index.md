@@ -10,7 +10,6 @@ sections:
     content:
       heading_level: 1
       title: Selected Publications
-      heading_note: "(For a complete list of publications, please see my [CV](/cv/).)"
       text: |-
         Selected published and accepted papers, with publication status shown for each entry.
 

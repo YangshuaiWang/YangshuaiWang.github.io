@@ -121,5 +121,5 @@ sections:
 
         S17-05-16, 10 Lower Kent Ridge Road, National University of Singapore, Singapore 119076
 
-        [Full CV (PDF)](/files/Yangshuai_Wang_CV.pdf) · [Google Sites homepage](https://sites.google.com/view/yangshuaiwang) · [Google Scholar](https://scholar.google.com/citations?user=MDfgwG0AAAAJ&hl=en)
+        [Google Sites homepage](https://sites.google.com/view/yangshuaiwang) · [Google Scholar](https://scholar.google.com/citations?user=MDfgwG0AAAAJ&hl=en)
 ---
