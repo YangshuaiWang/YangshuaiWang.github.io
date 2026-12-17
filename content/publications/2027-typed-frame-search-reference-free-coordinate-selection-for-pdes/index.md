@@ -17,6 +17,7 @@ source_order: 32
 source_checked: '2026-12-17'
 source_url: https://sites.google.com/view/yangshuaiwang/selected-publications
 status: accepted
+author_note: Corresponding author
 links:
 - type: url
   url: https://openreview.net/forum?id=mqntLSg7p9
@@ -24,3 +25,4 @@ links:
 summary: "Typed Frame Search: Reference-Free Coordinate Selection for PDEs. International Conference on Learning Representations (ICLR) (accepted), 2027."
 lastmod: '2026-12-17'
 ---
+*Corresponding author.*

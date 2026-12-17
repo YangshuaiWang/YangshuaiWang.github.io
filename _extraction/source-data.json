@@ -187,7 +187,7 @@
   "publications": [
     {
       "num": 32,
-      "author_note": null,
+      "author_note": "Corresponding author",
       "authors": [
         "Jiale Linghu",
         "me"
@@ -207,7 +207,7 @@
       "source_url": "https://sites.google.com/view/yangshuaiwang/selected-publications",
       "source_checked": "2026-12-17",
       "source_order": 32,
-      "source_text": "[32] Jiale Linghu and Yangshuai Wang, Typed Frame Search: Reference-Free Coordinate Selection for PDEs, International Conference on Learning Representations (ICLR) (accepted), 2027.",
+      "source_text": "[32] (Corresponding author) Jiale Linghu and Yangshuai Wang, Typed Frame Search: Reference-Free Coordinate Selection for PDEs, International Conference on Learning Representations (ICLR) (accepted), 2027.",
       "source_links": [
         "https://openreview.net/forum?id=mqntLSg7p9"
       ]
