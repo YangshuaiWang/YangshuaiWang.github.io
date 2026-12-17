@@ -186,6 +186,33 @@
   ],
   "publications": [
     {
+      "num": 32,
+      "author_note": null,
+      "authors": [
+        "Jiale Linghu",
+        "me"
+      ],
+      "title": "Typed Frame Search: Reference-Free Coordinate Selection for PDEs",
+      "venue": "International Conference on Learning Representations (ICLR) (accepted)",
+      "slug": "2027-typed-frame-search-reference-free-coordinate-selection-for-pdes",
+      "links": [
+        {
+          "type": "url",
+          "url": "https://openreview.net/forum?id=mqntLSg7p9",
+          "name": "OpenReview"
+        }
+      ],
+      "year": 2027,
+      "status": "accepted",
+      "source_url": "https://sites.google.com/view/yangshuaiwang/selected-publications",
+      "source_checked": "2026-12-17",
+      "source_order": 32,
+      "source_text": "[32] Jiale Linghu and Yangshuai Wang, Typed Frame Search: Reference-Free Coordinate Selection for PDEs, International Conference on Learning Representations (ICLR) (accepted), 2027.",
+      "source_links": [
+        "https://openreview.net/forum?id=mqntLSg7p9"
+      ]
+    },
+    {
       "num": 31,
       "author_note": "Corresponding author",
       "authors": [

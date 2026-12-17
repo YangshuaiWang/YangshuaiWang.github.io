@@ -1,7 +1,7 @@
 ---
 title: Selected Publications
 summary: Published and accepted research papers by Yangshuai Wang.
-lastmod: 2026-12-12
+lastmod: 2026-12-17
 type: landing
 cms_exclude: true
 sections:
