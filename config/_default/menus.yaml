@@ -1,4 +1,4 @@
-# Navigation links: homepage sections and independent publication/preprint archives.
+# Navigation links: homepage sections and independent publication archive.
 
 main:
   - name: Home
@@ -7,9 +7,6 @@ main:
   - name: Publications
     url: /publications/
     weight: 20
-  - name: Preprints
-    url: /preprints/
-    weight: 30
   - name: Talks
     url: /#talks
     weight: 40

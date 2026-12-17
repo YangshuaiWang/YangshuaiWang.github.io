@@ -12,8 +12,6 @@ sections:
       title: Selected Publications
       text: |-
         Selected published and accepted papers, with publication status shown for each entry.
-
-        [Selected preprints and other writing →](/preprints/)
   - block: side-collection
     id: published-papers
     content:

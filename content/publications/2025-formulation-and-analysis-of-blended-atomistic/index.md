@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Formulation and Analysis of Blended Atomistic to Higher-Order Continuum Coupling Methods for Crystalline
   Defects
 authors:

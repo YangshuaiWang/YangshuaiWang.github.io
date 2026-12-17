@@ -101,7 +101,15 @@ def main():
         errors.append("The CV must not be publicly deployed")
 
     source = json.loads((ROOT / "_extraction/source-data.json").read_text())
-    for path in ["index.html", "publications/index.html", "preprints/index.html", "teaching/index.html", "conferences/index.html"]:
+    if (SITE / "preprints/index.html").exists():
+        errors.append("The Preprints archive must not be publicly deployed")
+    for record in source["preprints"]:
+        if (SITE / "publications" / record["slug"] / "index.html").exists():
+            errors.append(f"Preprint still publicly deployed: {record['slug']}")
+    for kind in ("book", "thesis"):
+        if not (SITE / "publications" / source[kind]["slug"] / "index.html").exists():
+            errors.append(f"Missing public {kind} detail page")
+    for path in ["index.html", "publications/index.html", "teaching/index.html", "conferences/index.html"]:
         page = pages.get(SITE / path)
         if not page or page.h1 != 1:
             errors.append(f"{path}: expected exactly one h1")
@@ -111,8 +119,7 @@ def main():
     if SITE / "site-statistics/google-sites/index.html" not in pages:
         errors.append("Missing standalone Google Sites statistics card")
 
-    for path, records in [("publications/index.html", source["publications"]),
-                          ("preprints/index.html", source["preprints"] + [source["book"], source["thesis"]])]:
+    for path, records in [("publications/index.html", source["publications"])]:
         expected = [f"/publications/{r['slug']}/" for r in records]
         page = pages.get(SITE / path)
         if not page or page.citations != expected:
@@ -124,7 +131,7 @@ def main():
     print(f"PASS: {len(pages)} HTML files; internal links and anchors resolve; no unexpected remote runtime assets.")
     if GA_SCRIPT:
         print(f"PASS: one asynchronous {GA_ID} tag per content page; other runtime assets remain local.")
-    print(f"PASS: {len(source['publications'])} publications, {len(source['preprints'])} preprints, book and thesis appear in the correct archives and order.")
+    print(f"PASS: {len(source['publications'])} publications appear in order; book and thesis details remain available; preprints stay unpublished.")
     print("PASS: each main page has one h1.")
     return 0
 

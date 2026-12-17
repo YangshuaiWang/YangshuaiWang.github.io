@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Optimal Sobolev Approximation by Deterministic and Random Shallow Sigmoidal Networks
 authors:
 - Zhaohui Fu

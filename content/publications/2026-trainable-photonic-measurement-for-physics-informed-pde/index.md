@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Trainable Photonic Measurement for Physics-Informed PDE Learning
 authors:
 - Jiale Linghu

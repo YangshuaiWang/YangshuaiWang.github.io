@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Accelerated Method for the Equilibria of the Energy-Based Blended Quasicontinuum Model for Crystalline Defects based on Gradient Flows
 authors:
 - Junfeng Lu

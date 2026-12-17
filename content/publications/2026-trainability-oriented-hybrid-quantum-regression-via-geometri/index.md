@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Trainability-Oriented Hybrid Quantum Regression via Geometric Preconditioning and Curriculum Optimization
 authors:
 - Qingyu Meng

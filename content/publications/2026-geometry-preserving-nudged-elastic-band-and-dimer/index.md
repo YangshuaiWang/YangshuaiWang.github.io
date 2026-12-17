@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Geometry-Preserving Nudged Elastic Band and Dimer Methods under Anisotropic Force Uncertainty
 authors:
 - Yifan Yu

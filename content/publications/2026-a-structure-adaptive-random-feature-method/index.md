@@ -1,4 +1,5 @@
 ---
+draft: true
 title: A Structure-Adaptive Random Feature Method for High-Dimensional Elliptic PDEs
 authors:
 - Jiale Linghu
