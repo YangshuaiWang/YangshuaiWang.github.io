@@ -1,5 +1,5 @@
 ---
-title: Selected Publications
+title: Publications
 summary: Published and accepted research papers by Yangshuai Wang.
 lastmod: 2026-12-17
 type: landing
@@ -9,7 +9,7 @@ sections:
     id: publications-heading
     content:
       heading_level: 1
-      title: Selected Publications
+      title: Publications
       text: |-
         Selected published and accepted papers, with publication status shown for each entry.
   - block: side-collection
