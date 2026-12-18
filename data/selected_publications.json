@@ -1,12 +1,12 @@
 [
-  "2025-higher-order-far-field-boundary-conditions-for",
   "2026-higher-order-boundary-conditions-for-atomistic-dislocation",
-  "2021-a-posteriori-error-estimates-for-adaptive",
-  "2024-a-posteriori-error-estimate-and-adaptivity",
-  "2025-a-posteriori-analysis-and-adaptive-algorithms",
-  "2023-a-framework-for-a-generalisation-analysis",
-  "2025-an-atomic-cluster-expansion-potential-for",
   "2026-flexible-uncertainty-calibration-for-machine-learned-interat",
   "2026-ldd-rfm-learnable-domain-decomposition-for-random",
-  "2026-geometry-conditioned-basin-initialization-for-variational-quantum"
+  "2026-geometry-conditioned-basin-initialization-for-variational-quantum",
+  "2025-higher-order-far-field-boundary-conditions-for",
+  "2025-a-posteriori-analysis-and-adaptive-algorithms",
+  "2025-an-atomic-cluster-expansion-potential-for",
+  "2024-a-posteriori-error-estimate-and-adaptivity",
+  "2023-a-framework-for-a-generalisation-analysis",
+  "2021-a-posteriori-error-estimates-for-adaptive"
 ]
