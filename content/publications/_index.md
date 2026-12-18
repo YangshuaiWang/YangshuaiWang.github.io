@@ -1,7 +1,7 @@
 ---
-title: Publications
+title: Selected Publications
 summary: Published and accepted research papers by Yangshuai Wang.
-lastmod: 2026-12-17
+lastmod: 2026-12-18
 type: landing
 cms_exclude: true
 sections:
@@ -9,15 +9,15 @@ sections:
     id: publications-heading
     content:
       heading_level: 1
-      title: Publications
+      title: Selected Publications
       text: |-
-        Selected published and accepted papers, with publication status shown for each entry.
+        Ten representative papers on multiscale modeling, machine-learned interatomic potentials, scientific machine learning, and quantum computation.
   - block: side-collection
     id: published-papers
     content:
       title: Published & accepted
       count: 0
-      sort_by: source_order
+      selection: selected_publications
       numbered: true
       filters:
         folders: [publications]

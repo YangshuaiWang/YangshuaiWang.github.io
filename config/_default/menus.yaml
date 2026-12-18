@@ -4,7 +4,7 @@ main:
   - name: Home
     url: /#about
     weight: 10
-  - name: Publications
+  - name: Selected Publications
     url: /publications/
     weight: 20
   - name: Talks

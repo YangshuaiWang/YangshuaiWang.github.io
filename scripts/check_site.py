@@ -119,11 +119,14 @@ def main():
     if SITE / "site-statistics/google-sites/index.html" not in pages:
         errors.append("Missing standalone Google Sites statistics card")
 
-    for path, records in [("publications/index.html", source["publications"])]:
-        expected = [f"/publications/{r['slug']}/" for r in records]
-        page = pages.get(SITE / path)
-        if not page or page.citations != expected:
-            errors.append(f"{path}: archive order or membership differs from checked source")
+    selected = json.loads((ROOT / "data/selected_publications.json").read_text())
+    allowed = {r["slug"] for r in source["publications"]}
+    if len(selected) != 10 or len(set(selected)) != 10 or not set(selected) <= allowed:
+        errors.append("Expected ten distinct selected publications from the checked source")
+    expected = [f"/publications/{slug}/" for slug in selected]
+    page = pages.get(SITE / "publications/index.html")
+    if not page or page.citations != expected:
+        errors.append("publications/index.html: selection order or membership differs from the curated list")
 
     if errors:
         print("\n".join(sorted(set(errors))))
@@ -131,7 +134,7 @@ def main():
     print(f"PASS: {len(pages)} HTML files; internal links and anchors resolve; no unexpected remote runtime assets.")
     if GA_SCRIPT:
         print(f"PASS: one asynchronous {GA_ID} tag per content page; other runtime assets remain local.")
-    print(f"PASS: {len(source['publications'])} publications appear in order; book and thesis details remain available; preprints stay unpublished.")
+    print(f"PASS: {len(selected)} selected publications appear in order; book and thesis details remain available; preprints stay unpublished.")
     print("PASS: each main page has one h1.")
     return 0
 

@@ -2,7 +2,7 @@
      filtered, sorted list of content (publications/talks/etc.), rendered through the existing
      view partials. Shows only `count` items with a "see all" link to the full archive when more
      exist. Content options: title, count, filters { folders, tag, exclude_tag, exclude_featured },
-     archive { link, text }, sort_by (date or source_order), numbered (bool). Design options: view. */}}
+     archive { link, text }, sort_by (date or source_order), numbered (bool), selection (ordered slug list in site data). Design options: view. */}}
 {{ $page := .wcPage }}
 {{ $block := .wcBlock }}
 {{ $content := $block.content }}
@@ -67,7 +67,25 @@
   {{ $query = where $query "Params.featured" "!=" true }}
 {{ end }}
 
+{{ $selection := slice }}
+{{ with index $content "selection" }}
+  {{ $key := . }}
+  {{ with index site.Data $key }}
+    {{ range . }}
+      {{ $slug := . }}
+      {{ with site.GetPage (printf "/publications/%s" $slug) }}
+        {{ $selection = $selection | append . }}
+      {{ else }}
+        {{ errorf "Selected publication %s has no public detail page" $slug }}
+      {{ end }}
+    {{ end }}
+  {{ else }}
+    {{ errorf "Missing publication selection %s" $key }}
+  {{ end }}
+{{ end }}
+
 {{ $count := len $query }}
+{{ with $selection }}{{ $count = len . }}{{ end }}
 {{ $numbered := partial "functions/coerce_bool" (dict "value" (index $content "numbered") "default" false) }}
 {{ $query = sort $query "Date" "desc" }}
 {{ if eq (index $content "sort_by") "source_order" }}
@@ -75,6 +93,8 @@
   {{ $query = sort $query "Params.source_order" "desc" }}
 {{ end }}
 {{ $query = first $items_count $query }}
+{{ $items := $query }}
+{{ with $selection }}{{ $items = . }}{{ end }}
 
 {{ $title := "" }}
 {{ with index $content "title" }}{{ $title = printf "%v" . | emojify | $page.RenderString }}{{ end }}
@@ -108,16 +128,16 @@
     </div>
     <div class="academic-section-content md:col-span-8 mt-4 md:mt-0">
       {{ if $numbered }}
-      <ol class="academic-citation-list" reversed start="{{ $count }}">
-        {{ range $index, $item := $query }}
-          <li value="{{ sub $count $index }}">
+      <ol class="academic-citation-list"{{ if not $selection }} reversed start="{{ $count }}"{{ end }}>
+        {{ range $index, $item := $items }}
+          <li value="{{ if $selection }}{{ add $index 1 }}{{ else }}{{ sub $count $index }}{{ end }}">
             {{ partial "functions/render_view" (dict "page" $block "item" . "view" $view "index" $index "config" dict) }}
           </li>
         {{ end }}
       </ol>
       {{ else }}
       <div class="flex flex-col space-y-3">
-        {{ range $index, $item := $query }}
+        {{ range $index, $item := $items }}
           {{ partial "functions/render_view" (dict "page" $block "item" . "view" $view "index" $index "config" dict) }}
         {{ end }}
       </div>
